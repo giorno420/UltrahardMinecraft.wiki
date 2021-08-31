@@ -1,0 +1,1 @@
+there is no config. You have no control on how to change stuff. The only way to do that is to learn java and do it yourself in the Java code. You have no freedom to edit a config file. Everything is fixed.
